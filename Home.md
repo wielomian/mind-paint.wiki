@@ -1,1 +1,1 @@
-Welcome to the mind-paint wiki!
+Welcome to the Mind Paint Wiki Pages!
